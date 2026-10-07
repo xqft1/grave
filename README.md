@@ -1,5 +1,7 @@
 # Graveyard Trespasser (GRAVE)
 
+// also on Robinhood chain. more info here - - https://github.com/xqft1/GRAVE_ROBIN
+
 Graveyard Trespasser (ticker: **GRAVE**) is an open-source Internet Computer
 (IC) token system with:
 
